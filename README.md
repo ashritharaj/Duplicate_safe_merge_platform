@@ -1,11 +1,8 @@
 # Duplicate-Safe Incremental Merge Diagnostics and Repair Platform
-
 > **College Project — Phase 1 Complete**  
 > A full-stack web application for detecting, diagnosing, and safely repairing duplicate order records.
-
 ---
 ## Technology Stack
-
 | Layer | Technology |
 |---|---|
 | Frontend | React 18, Vite 6, Tailwind CSS 3 |
@@ -16,11 +13,8 @@
 | Charts | Recharts |
 | Icons | Lucide React |
 | HTTP Client | Axios |
-
 ---
-
 ## Project Structure
-
 ```text
 duplicate-safe-merge-platform/
 ├── backend/
@@ -69,12 +63,8 @@ duplicate-safe-merge-platform/
 | Charts     | Recharts                               |
 | Icons      | Lucide React                           |
 | HTTP       | Axios                                  |
-
 ---
-
 ## 📁 Project Structure
-
-```
 duplicate-safe-merge-platform/
 ├── backend/
 │   ├── app/
@@ -120,48 +110,36 @@ duplicate-safe-merge-platform/
     ├── package.json
     ├── vite.config.js
     └── tailwind.config.js
-```
-
 ---
-
 ## Quick Start (Local Development)
-
 ### Prerequisites
-
 - Python 3.10 or later
 - pip
 - Node.js 18 or later
 - npm
 
 ### 1. Open the Project
-
 Open PowerShell in the project directory:
-
 ```powershell
 cd C:\Projects\duplicate-safe-merge-platform\duplicate-safe-merge-platform
 =======
 ## 🚀 Quick Start (Local Development)
-
 ### Prerequisites
-
 - Python 3.10+ and pip
 - Node.js 18+ and npm
 
 ### 1. Clone / Open the Project
-
 ```bash
 cd d:\duplicate-safe-merge-platform
 ```
 
 ### 2. Backend Setup
 Navigate to the backend directory:
-
 ```powershell
 cd backend
 ```
 
 Create the environment file:
-
 ```powershell
 copy .env.example .env
 ```
@@ -173,51 +151,35 @@ pip install -r requirements.txt
 ```
 
 Start the backend server:
-
 ```powershell
 python -m uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
 ```
 
 Backend URL: http://localhost:8000
-
 Swagger API Documentation: http://localhost:8000/api/docs
 
 ### 3. Frontend Setup
-
 Open a second PowerShell terminal in the project root:
-
 ```powershell
 cd C:\Projects\duplicate-safe-merge-platform\duplicate-safe-merge-platform\frontend
 ```
-
 Install Node dependencies:
-
 ```powershell
 npm install
 ```
 
 Start the frontend:
-
 ```powershell
 npm run dev
 ```
-
 Frontend URL: http://localhost:5173
-
 ---
-
 ## Database Configuration
-
 ### Local Development — SQLite
-
 SQLite is used by default for local development.
-
 No separate database server is required.
-
 Database location:
-
 ```text
-=======
 ```bash
 cd backend
 
@@ -235,21 +197,15 @@ Backend is now live at: **http://localhost:8000**
 Swagger docs: **http://localhost:8000/api/docs**
 
 ### 3. Frontend Setup
-
 Open a **second terminal**:
-
 ```bash
 cd frontend
-
 # Install Node dependencies
 npm install
-
 # Start the dev server
 npm run dev
 ```
-
-Frontend is now live at: **http://localhost:5173**
-
+Frontend is now live at: **http://localhost:5173**\
 ---
 
 ## ✅ Verification Checklist
@@ -267,17 +223,13 @@ Frontend is now live at: **http://localhost:5173**
 ## 🗄️ Database
 
 ### Local (default) — SQLite
-
 No setup needed. The database file is created automatically at:
 ```
 >>>>>>> origin/main
 backend/data/merge_platform.db
 ```
-
 ### Production — PostgreSQL
-
 For production deployment:
-
 1. Create a PostgreSQL database.
 2. Configure the database connection in `backend/.env`.
 3. Update the `DATABASE_URL` variable.
